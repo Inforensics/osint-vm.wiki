@@ -34,3 +34,7 @@ Welcome to the osint-vm wiki! More dedicated documentation to come.
 
 ### Troubleshooting
 If issues occur, close arandr and run `xrandr` in the terminal to verify available modes and current settings.
+
+# How do I install Kali packages?
+The kali-rolling apt repos are already added to osint-vm, just do `sudo apt update` `sudo apt install <kali-package>`
+
