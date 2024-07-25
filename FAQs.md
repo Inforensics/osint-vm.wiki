@@ -1,6 +1,5 @@
 Welcome to the osint-vm wiki! More dedicated documentation to come.
 
-## FAQs
 # _How do you change screen resolution?_
 
 ### Changing Resolution
