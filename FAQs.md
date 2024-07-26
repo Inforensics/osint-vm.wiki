@@ -37,3 +37,42 @@ If issues occur, close arandr and run `xrandr` in the terminal to verify availab
 # How do I install Kali packages?
 The kali-rolling apt repos are already added to osint-vm, just do `sudo apt update` `sudo apt install <kali-package>`
 
+# How do I configure Ollama to allow internal network access?
+
+1. On the Ollama host machine:
+
+   Edit the Ollama configuration file:
+   ```
+   sudo nano /etc/ollama/daemon.json
+   ```
+   
+   Add or modify these lines:
+   ```json
+   {
+     "listen": "0.0.0.0:11434"
+   }
+   ```
+
+2. Restart the Ollama service:
+   ```
+   sudo systemctl restart ollama
+   ```
+
+3. Configure firewall (if active) to allow port 11434:
+   ```
+   sudo ufw allow 11434/tcp
+   ```
+
+4. On the client machine:
+
+   Set the OLLAMA_HOST environment variable:
+   ```
+   export OLLAMA_HOST=http://<ollama-host-ip>:11434
+   ```
+
+5. Test the connection from the client:
+   ```
+   ollama list
+   ```
+
+
