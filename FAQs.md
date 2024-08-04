@@ -74,5 +74,8 @@ The kali-rolling apt repos are already added to osint-vm, just do `sudo apt upda
    ```
    ollama list
    ```
-
+# How to I verify the .sig file?
+Install `signify-openbsd` package.
+Example:
+`signify-openbsd -V -p inforensics.pub -x inforensics-osint-vm-beta-v01.2.sig` 
 
